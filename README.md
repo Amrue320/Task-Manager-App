@@ -135,12 +135,16 @@ Query params supported on `GET /api/tasks`: `status` (`all`|`completed`|`pending
 
 ## Screenshots
 
-Add screenshots of the Login, Register, and Dashboard (light/dark mode) pages here after
-running the app locally, e.g.:
+<img width="1920" height="1080" alt="Screenshot (1039)" src="https://github.com/user-attachments/assets/51afc4fb-7031-4152-82e8-3983f165663e" />
+<img width="1920" height="1080" alt="Screenshot (1040)" src="https://github.com/user-attachments/assets/8b34e0e4-eaca-41ce-8e9f-279f8e330a2e" />
+<img width="1920" height="1080" alt="Screenshot (1041)" src="https://github.com/user-attachments/assets/01ea147c-b5ac-4660-9710-4586a03590db" />
+<img width="1920" height="1080" alt="Screenshot (1042)" src="https://github.com/user-attachments/assets/fe0371e6-5022-4c85-854f-98705b6927f4" />
 
-```
-![Login](screenshots/login.png)
-![Dashboard](screenshots/dashboard.png)
+
+
+
+
+
 ```
 
 ## Notes on Design Decisions
